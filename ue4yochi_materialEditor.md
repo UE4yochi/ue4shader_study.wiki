@@ -1,7 +1,5 @@
 独りUE4Shader研究
 
-
-
 <h1> 唐突だが、Shader書きたい！ </h1>
 
 
